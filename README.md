@@ -4,6 +4,8 @@ This project is a full-stack Weather App that fulfills the assessment requiremen
 
 ![Weather App forecast and saved records](docs/screenshots/weather-app-with-forecast.png)
 
+![Weather App search screen with saved records](docs/screenshots/weather-app-saved-records.png)
+
 - **Tech 1:** Current weather and five-day forecast, flexible location search, geolocation, and Google Maps integration.
 - **Tech 2:** JSON file-based CRUD in `data/weather_records.json`, input validation, and JSON/CSV/PDF exports.
 

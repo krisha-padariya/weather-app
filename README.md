@@ -1,72 +1,35 @@
-# Weather App
+# Weather App - Tech Assessment 1 & 2
 
-A full-stack weather application by **Krisha Padariya**. Search for a place, check current conditions and a five-day forecast, then save and manage weather records.
+This project is a full-stack Weather App that fulfills the assessment requirements.
 
-## Screenshots
+![Weather App forecast and saved records](docs/screenshots/weather-app-with-forecast.png)
 
-### Current weather and forecast
+- **Tech 1:** Current weather and five-day forecast, flexible location search, geolocation, and Google Maps integration.
+- **Tech 2:** JSON file-based CRUD in `data/weather_records.json`, input validation, and JSON/CSV/PDF exports.
 
-![Weather App showing current weather, five-day forecast, and saved records](docs/screenshots/weather-app-with-forecast.png)
+## Run locally
 
-### Location search screen
+Requires Node.js and npm.
 
-![Weather App showing location search controls and saved records](docs/screenshots/weather-app-search-screen.png)
+```powershell
+npm install
+Copy-Item .env.example .env
+```
 
-## Features
+Add your WeatherAPI key to `.env` as `WEATHER_API_KEY=your_key_here`, then run:
 
-- Search by city, postal code, landmark, or GPS coordinates; use your device location.
-- View current conditions and a five-day forecast.
-- Save forecasts for a selected date range. The app validates dates and locations.
-- View, search, edit, and delete saved records.
-- Export saved data as JSON, CSV, or PDF.
-- Open the selected location in Google Maps.
-- Read about PM Accelerator in the app’s Info panel.
-- Store records in `data/weather_records.json`.
+```powershell
+npm run dev
+```
 
-## Built with
+Open the client URL shown in the terminal (usually `http://localhost:5173`). The API server runs on port `5000`.
 
-- React and Vite for the client
-- Node.js and Express for the server
-- WeatherAPI.com for place search and weather forecasts
-- Unsplash for the weather background images
+## Demo flow
 
-## Run locally in VS Code
+1. Enter a location and fetch its weather.
+2. Save the forecast and view it in Saved Records.
+3. View, edit, or delete a record; export the records.
 
-You need Node.js 20 or newer and npm.
-
-1. Open this project folder in VS Code.
-2. Open **Terminal → New Terminal** and install packages:
-
-   ```powershell
-   npm install
-   ```
-
-3. Create your local environment file:
-
-   ```powershell
-   Copy-Item .env.example .env
-   ```
-
-4. Open `.env` and add your WeatherAPI key:
-
-   ```env
-   WEATHER_API_KEY=your_key_here
-   PORT=5000
-   ```
-
-5. Start the client and server:
-
-   ```powershell
-   npm run dev
-   ```
-
-Open the Vite address printed in the terminal, usually [http://localhost:5173](http://localhost:5173). The API server runs on port `5000`.
-
-Keep `.env` private. It is ignored by Git; do not upload your API key.
-
-## Data and project information
-
-Saved records and their forecast details are stored in `data/weather_records.json`. The app creates the JSON file if it does not exist.
+Weather and place data use WeatherAPI.com. The Info panel describes PM Accelerator.
 
 **Weather App by Krisha Padariya**
-

@@ -1,35 +1,35 @@
 [
   {
     "id": "ad14be3f-e429-4a06-801c-36114a1d7fa1",
-    "locationInput": "Spiti",
-    "resolvedCity": "Spiti",
+    "locationInput": "navsari",
+    "resolvedCity": "Navsari",
     "country": "India",
-    "lat": 32.08,
-    "lon": 78.22,
+    "lat": 20.85,
+    "lon": 72.92,
     "dateRange": {
       "start": "2026-12-14",
-      "end": "2026-12-18"
+      "end": "2026-12-15"
     },
     "currentWeather": {
-      "temp": -23.6,
-      "feels_like": -27.9,
-      "humidity": 58,
-      "wind_speed": 1,
+      "temp": 30.3,
+      "feels_like": 28.1,
+      "humidity": 28,
+      "wind_speed": 3.1111111111111107,
       "weather": [
         {
-          "main": "Sunny",
-          "description": "Sunny",
-          "icon": "113"
+          "main": "Smoky haze",
+          "description": "Smoky haze",
+          "icon": "149"
         }
       ],
-      "pressure": 1036
+      "pressure": 1011
     },
     "forecast": [
       {
         "dt": 1797206400,
         "temp": {
-          "min": -29.9,
-          "max": -18.9
+          "min": 17.8,
+          "max": 30.3
         },
         "weather": [
           {
@@ -42,62 +42,20 @@
       {
         "dt": 1797292800,
         "temp": {
-          "min": -28.1,
-          "max": -14.9
+          "min": 18,
+          "max": 32.3
         },
         "weather": [
           {
-            "main": "Sunny",
-            "description": "Sunny",
-            "icon": "113"
-          }
-        ]
-      },
-      {
-        "dt": 1797379200,
-        "temp": {
-          "min": -21.8,
-          "max": -12.7
-        },
-        "weather": [
-          {
-            "main": "Moderate snow",
-            "description": "Moderate snow",
-            "icon": "332"
-          }
-        ]
-      },
-      {
-        "dt": 1797465600,
-        "temp": {
-          "min": -25.8,
-          "max": -16
-        },
-        "weather": [
-          {
-            "main": "Partly Cloudy",
-            "description": "Partly Cloudy",
-            "icon": "116"
-          }
-        ]
-      },
-      {
-        "dt": 1797552000,
-        "temp": {
-          "min": -26.4,
-          "max": -10.6
-        },
-        "weather": [
-          {
-            "main": "Partly Cloudy",
-            "description": "Partly Cloudy",
-            "icon": "116"
+            "main": "Smoky haze",
+            "description": "Smoky haze",
+            "icon": "149"
           }
         ]
       }
     ],
     "createdAt": "2026-12-14T03:32:31.189Z",
-    "updatedAt": "2026-12-14T03:32:31.189Z"
+    "updatedAt": "2026-12-14T08:58:28.803Z"
   },
   {
     "id": "3d1083df-eb9b-4fab-bd1b-0ba2acf29508",

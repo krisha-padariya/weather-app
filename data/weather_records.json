@@ -1,5 +1,105 @@
 [
   {
+    "id": "aea6e6e4-72ea-4b2f-87eb-1ed0d5bd644a",
+    "locationInput": "Surat",
+    "resolvedCity": "Surat",
+    "country": "India",
+    "lat": 20.97,
+    "lon": 72.9,
+    "dateRange": {
+      "start": "2026-12-14",
+      "end": "2026-12-18"
+    },
+    "currentWeather": {
+      "temp": 29.1,
+      "feels_like": 27.3,
+      "humidity": 31,
+      "wind_speed": 2.8055555555555554,
+      "weather": [
+        {
+          "main": "Sunny",
+          "description": "Sunny",
+          "icon": "113"
+        }
+      ],
+      "pressure": 1012
+    },
+    "forecast": [
+      {
+        "dt": 1797206400,
+        "temp": {
+          "min": 18.2,
+          "max": 30
+        },
+        "weather": [
+          {
+            "main": "Sunny",
+            "description": "Sunny",
+            "icon": "113"
+          }
+        ]
+      },
+      {
+        "dt": 1797292800,
+        "temp": {
+          "min": 18.2,
+          "max": 31.9
+        },
+        "weather": [
+          {
+            "main": "Smoky haze",
+            "description": "Smoky haze",
+            "icon": "149"
+          }
+        ]
+      },
+      {
+        "dt": 1797379200,
+        "temp": {
+          "min": 18.1,
+          "max": 31.3
+        },
+        "weather": [
+          {
+            "main": "Sunny",
+            "description": "Sunny",
+            "icon": "113"
+          }
+        ]
+      },
+      {
+        "dt": 1797465600,
+        "temp": {
+          "min": 17.1,
+          "max": 30
+        },
+        "weather": [
+          {
+            "main": "Partly Cloudy",
+            "description": "Partly Cloudy",
+            "icon": "116"
+          }
+        ]
+      },
+      {
+        "dt": 1797552000,
+        "temp": {
+          "min": 16.4,
+          "max": 31.3
+        },
+        "weather": [
+          {
+            "main": "Cloudy",
+            "description": "Cloudy",
+            "icon": "119"
+          }
+        ]
+      }
+    ],
+    "createdAt": "2026-12-14T07:46:01.077Z",
+    "updatedAt": "2026-12-14T07:46:01.077Z"
+  },
+  {
     "id": "ad14be3f-e429-4a06-801c-36114a1d7fa1",
     "locationInput": "Spiti",
     "resolvedCity": "Spiti",

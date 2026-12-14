@@ -1,49 +1,35 @@
 [
   {
-    "id": "a47c4f1d-ae15-4162-944e-0f9b1ae375e6",
-    "locationInput": "Surat",
-    "resolvedCity": "Surat",
+    "id": "90c577c6-caba-49db-acc3-e05218549cfb",
+    "locationInput": "Navsari",
+    "resolvedCity": "Navsari",
     "country": "India",
-    "lat": 20.97,
-    "lon": 72.9,
+    "lat": 20.85,
+    "lon": 72.92,
     "dateRange": {
-      "start": "2026-12-13",
-      "end": "2026-12-17"
+      "start": "2026-12-14",
+      "end": "2026-12-18"
     },
     "currentWeather": {
-      "temp": 21.6,
-      "feels_like": 20.7,
-      "humidity": 54,
-      "wind_speed": 2.111111111111111,
+      "temp": 22.3,
+      "feels_like": 20.6,
+      "humidity": 47,
+      "wind_speed": 2.694444444444444,
       "weather": [
         {
-          "main": "Clear",
-          "description": "Clear",
+          "main": "Sunny",
+          "description": "Sunny",
           "icon": "113"
         }
       ],
-      "pressure": 1013
+      "pressure": 1015
     },
     "forecast": [
       {
-        "dt": 1797120000,
-        "temp": {
-          "min": 19.7,
-          "max": 29.4
-        },
-        "weather": [
-          {
-            "main": "Sunny",
-            "description": "Sunny",
-            "icon": "113"
-          }
-        ]
-      },
-      {
         "dt": 1797206400,
         "temp": {
-          "min": 18.2,
-          "max": 30.1
+          "min": 17.8,
+          "max": 30.2
         },
         "weather": [
           {
@@ -56,8 +42,8 @@
       {
         "dt": 1797292800,
         "temp": {
-          "min": 18.1,
-          "max": 32
+          "min": 17.9,
+          "max": 32.4
         },
         "weather": [
           {
@@ -70,8 +56,8 @@
       {
         "dt": 1797379200,
         "temp": {
-          "min": 18,
-          "max": 31.3
+          "min": 17.9,
+          "max": 31.6
         },
         "weather": [
           {
@@ -84,8 +70,122 @@
       {
         "dt": 1797465600,
         "temp": {
-          "min": 16.9,
-          "max": 30
+          "min": 16.8,
+          "max": 30.2
+        },
+        "weather": [
+          {
+            "main": "Partly Cloudy",
+            "description": "Partly Cloudy",
+            "icon": "116"
+          }
+        ]
+      },
+      {
+        "dt": 1797552000,
+        "temp": {
+          "min": 16,
+          "max": 31.5
+        },
+        "weather": [
+          {
+            "main": "Cloudy",
+            "description": "Cloudy",
+            "icon": "119"
+          }
+        ]
+      }
+    ],
+    "createdAt": "2026-12-14T03:33:30.345Z",
+    "updatedAt": "2026-12-14T03:33:30.345Z"
+  },
+  {
+    "id": "ad14be3f-e429-4a06-801c-36114a1d7fa1",
+    "locationInput": "Spiti",
+    "resolvedCity": "Spiti",
+    "country": "India",
+    "lat": 32.08,
+    "lon": 78.22,
+    "dateRange": {
+      "start": "2026-12-14",
+      "end": "2026-12-18"
+    },
+    "currentWeather": {
+      "temp": -23.6,
+      "feels_like": -27.9,
+      "humidity": 58,
+      "wind_speed": 1,
+      "weather": [
+        {
+          "main": "Sunny",
+          "description": "Sunny",
+          "icon": "113"
+        }
+      ],
+      "pressure": 1036
+    },
+    "forecast": [
+      {
+        "dt": 1797206400,
+        "temp": {
+          "min": -29.9,
+          "max": -18.9
+        },
+        "weather": [
+          {
+            "main": "Sunny",
+            "description": "Sunny",
+            "icon": "113"
+          }
+        ]
+      },
+      {
+        "dt": 1797292800,
+        "temp": {
+          "min": -28.1,
+          "max": -14.9
+        },
+        "weather": [
+          {
+            "main": "Sunny",
+            "description": "Sunny",
+            "icon": "113"
+          }
+        ]
+      },
+      {
+        "dt": 1797379200,
+        "temp": {
+          "min": -21.8,
+          "max": -12.7
+        },
+        "weather": [
+          {
+            "main": "Moderate snow",
+            "description": "Moderate snow",
+            "icon": "332"
+          }
+        ]
+      },
+      {
+        "dt": 1797465600,
+        "temp": {
+          "min": -25.8,
+          "max": -16
+        },
+        "weather": [
+          {
+            "main": "Partly Cloudy",
+            "description": "Partly Cloudy",
+            "icon": "116"
+          }
+        ]
+      },
+      {
+        "dt": 1797552000,
+        "temp": {
+          "min": -26.4,
+          "max": -10.6
         },
         "weather": [
           {
@@ -96,8 +196,8 @@
         ]
       }
     ],
-    "createdAt": "2026-12-13T17:32:42.637Z",
-    "updatedAt": "2026-12-13T17:32:42.637Z"
+    "createdAt": "2026-12-14T03:32:31.189Z",
+    "updatedAt": "2026-12-14T03:32:31.189Z"
   },
   {
     "id": "3d1083df-eb9b-4fab-bd1b-0ba2acf29508",
